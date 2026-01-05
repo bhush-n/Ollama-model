@@ -129,7 +129,7 @@ Dockerization
 ## 📌 Key Takeaway
 
 LangChain is LLM-agnostic.
-OpenAI is optional — local LLMs are powerful, private, and cost-free.
+OpenAI is optional local LLMs are powerful, private, and cost-free.
 
 # 👨‍💻 Author
 
